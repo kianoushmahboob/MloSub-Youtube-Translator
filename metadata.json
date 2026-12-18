@@ -1,0 +1,6 @@
+{
+  "name": "MloSub Studio",
+  "description": "Paste a YouTube link to automatically process original captions or video audio, watch with synchronized translated subtitles, download SRT/VTT files, and optionally sync to Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
